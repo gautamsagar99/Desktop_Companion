@@ -15,9 +15,8 @@ A 100% bug-free, highly interactive desktop companion built with PyQt6. This com
 
 ## Project Structure
 
-- `main.py`: The advanced eye-tracking stationary blob companion.
-- `basic_pet/basic_pet.py`: The original basic drag-and-drop animated pet.
-- `requirements.txt`: Python dependencies.
+- `master_pet.py`: The unified pet launcher containing all 5 skins (Classic, Cyber, Golden, Shadow, Ghost).
+- `sprite_pet.py`: The core engine for the 2D animated pixel-art cat.
 
 ## Installation
 
@@ -34,15 +33,23 @@ A 100% bug-free, highly interactive desktop companion built with PyQt6. This com
 
 ## Usage
 
-Run the advanced stationary companion:
+Run the Master Pet (All Skins):
 ```powershell
-python main.py
+python master_pet.py
 ```
+*(You can right-click the pet at any time to dynamically switch its skin to any of the 5 options!)*
 
-Run the basic legacy pet:
-```powershell
-python basic_pet/basic_pet.py
-```
+## Running at Startup (Background)
+
+To have your companion launch automatically when you turn on your PC (and run silently in the background without a console window), a VBScript has been provided:
+
+1. Press `Win + R` on your keyboard to open the Run dialog.
+2. Type `shell:startup` and press Enter. This will open your Windows Startup folder.
+3. Right-click inside the Startup folder and select **New -> Shortcut**.
+4. Browse to and select the `start_companion.vbs` file located in this project folder (`d:\PROJECTS\2026\Desktop_Companion\start_companion.vbs`).
+5. Click Next and Finish.
+
+Now, every time you start Windows, the companion will quietly launch in the background using `master_pet.py`. You can right click it at any time to switch its skin.
 
 ## System Tray
 
